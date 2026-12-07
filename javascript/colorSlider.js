@@ -1,6 +1,8 @@
 // get the value of the slider
 document.getElementById("colorRange").oninput = function() {
+    // get the value of the slider
     let value = this.value;
+    // change the value of the colors accordingly
     if (value <= 255) {
         red = 255;
         green = value;
@@ -21,8 +23,15 @@ document.getElementById("colorRange").oninput = function() {
         red = value - 1020;
         green = 0;
         blue = 255;
+    } else if (value <= 1530) {
+        red = 255;
+        green = 0;
+        blue = value - 1275;
     }
+    // update vaiables that store the value of the color
     document.getElementById("redAmount").innerHTML = red;
     document.getElementById("greenAmount").innerHTML = green;
     document.getElementById("blueAmount").innerHTML = blue;
+    // update the example
+    document.getElementById("displayColor").style.backgroundColor = `rgb(${red}, ${green}, ${blue})`;
 }
