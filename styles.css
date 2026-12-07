@@ -47,6 +47,8 @@
     position: absolute;
     left: calc(50% - 250px);
     top: 550px;
-    background: rgb(200, 200, 200);
     width: 500px;
+    height: 25px;
+    outline: none;
+    background: rgb(200, 200, 200);
 }
