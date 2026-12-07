@@ -26,7 +26,7 @@ document.getElementById("colorRange").oninput = function() {
     } else if (value <= 1530) {
         red = 255;
         green = 0;
-        blue = value - 1275;
+        blue = 1530 - value;
     }
     // update vaiables that store the value of the color
     document.getElementById("redAmount").innerHTML = red;
