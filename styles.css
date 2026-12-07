@@ -64,3 +64,13 @@
     background: rgb(0, 0, 0);
     cursor: pointer;
 }
+
+/* pick a color with same shade */
+#pickColor {
+    position: absolute;
+    left: calc(50% - 250);
+    top: 405px;
+    width: 500px;
+    height: 160px;
+    background-color: rgb(0, 0, 0);
+}
