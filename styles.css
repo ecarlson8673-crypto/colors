@@ -1,6 +1,6 @@
 #displayColor {
     position: absolute;
-    left: calc(50% - 100px);
+    left: calc(50% - 200px);
     top: 100px;
     width: 400px;
     height: 200px;
@@ -16,7 +16,7 @@
 }
 #background {
     position: absolute;
-    left: calc(50% - 225px);
+    left: calc(50% - 230px);
     top: 75px;
     width: 450px;
     height: 325px;
