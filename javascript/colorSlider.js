@@ -1,5 +1,5 @@
 // get the value of the slider
-document.getElementById("red").oninput = function() {
+document.getElementById("colorRange").oninput = function() {
     let value = this.value;
     if (value <= 255) {
         red = 255;
