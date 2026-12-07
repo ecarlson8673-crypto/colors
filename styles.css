@@ -1,0 +1,8 @@
+#displayColor {
+    position: absolute;
+    left: calc(50% - 50px);
+    top: calc(50% - 100px);
+    width: 200px;
+    height: 100px;
+    background-color: rgb(0, 0 , 0);
+}
