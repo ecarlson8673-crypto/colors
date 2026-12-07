@@ -16,7 +16,7 @@
     top: 400px;
     width: 600px;
     height: 175px;
-    background-color: rgb(220, 220, 255);
+    background-color: rgb(150, 150, 150);
     border-radius: 25px;
     border-style: solid;
     border-color: rgb(0, 0 ,0);
@@ -50,6 +50,15 @@
     left: calc(50% - 250px);
     top: 550px;
     width: 500px;
+    height: 25px;
     outline: none;
     background: rgb(200, 200, 200);
+}
+#colorRange::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 25px;
+    height: 25px;
+    background: rgb(0, 0, 0);
+    cursor: pointer;
 }
