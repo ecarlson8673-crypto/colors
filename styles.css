@@ -34,12 +34,19 @@
     border-color: rgb(0, 0, 0);
     border-width: 5px;
 }
+#color {
+    position: absolute;
+    left: calc(50% - 350px);
+    top: 30px;
+    width: 700px;
+    text-align: center;
+}
 
 /* sliders */
 #colorRange {
     position: absolute;
     left: calc(50% - 250px);
-    top: 420px;
+    top: 550px;
     background: rgb(200, 200, 200);
     width: 500px;
 }
