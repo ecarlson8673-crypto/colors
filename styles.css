@@ -37,18 +37,19 @@
 #color {
     position: absolute;
     left: calc(50% - 350px);
-    top: 30px;
+    top: 35px;
     width: 700px;
     text-align: center;
+    font-size: 25px;
 }
 
 /* sliders */
 #colorRange {
+    -webkit-appearance: none;
     position: absolute;
     left: calc(50% - 250px);
     top: 550px;
     width: 500px;
-    height: 25px;
     outline: none;
     background: rgb(200, 200, 200);
 }
