@@ -1,7 +1,7 @@
 #displayColor {
     position: absolute;
     left: calc(50% - 100px);
-    top: calc(50% - 200px);
+    top: 100px;
     width: 400px;
     height: 200px;
     background-color: rgb(0, 0 , 0);
@@ -9,15 +9,15 @@
 #pickerBackground {
     position: absolute;
     left: calc(50% - 200px);
-    top: calc(50% + 125px);
+    top: 325px;
     width: 400px;
     height: 100px;
     background-color: rgb(0, 0, 0);
 }
 #background {
     position: absolute;
-    left: calc(50% - 175px);
-    top: calc(50% - 75px);
+    left: calc(50% - 225px);
+    top: 75px;
     width: 450px;
     height: 325px;
     background-color: rgb(200, 200, 200);
