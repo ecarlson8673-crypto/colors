@@ -50,15 +50,17 @@
     left: calc(50% - 250px);
     top: 550px;
     width: 500px;
-    height: 25px;
+    height: 20px;
     outline: none;
+    border-radius: 10px;
     background: rgb(200, 200, 200);
 }
 #colorRange::-webkit-slider-thumb {
     -webkit-appearance: none;
     appearance: none;
-    width: 25px;
-    height: 25px;
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
     background: rgb(0, 0, 0);
     cursor: pointer;
 }
