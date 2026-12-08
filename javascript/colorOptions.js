@@ -29,6 +29,11 @@ function changePicker() {
     let row = 1;
     let column = 0;
     for (let i = 0; i < width * height; i++) {
+        // if column at end increase row
+        if (column == width) {
+            column = 0;
+            row++;
+        }
         if (red > green && red > blue) {
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${(row / height * (red))}, ${(column / width * (green))}, ${(column / width * (blue))})`;
         } else if (green > red && green > blue) {
@@ -36,6 +41,8 @@ function changePicker() {
         } else if (blue > red && blue > green) {
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${(column / width * (red))}, ${(column / width * (green))}, ${(row / height * (blue))})`;
         }
+        // increase column
+        column++;
     }
     document.getElementById("ex").innerHTML = "Worked";
 }
