@@ -43,14 +43,14 @@ function changePicker() {
             let B = column / width * (255 - blue) * (row / height);
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         } else if (green > red && green > blue) {
-            let R = 0;
-            let G = 0;
-            let B = 0;
+            let R = column / width * (255 - red) * (row / height);
+            let G = row / height * green;
+            let B = column / width * (255 - blue) * (row / height);
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         } else if (blue > red && blue > green) {
-            let R = 0;
-            let G = 0;
-            let B = 0;
+            let R = column / width * (255 - red) * (row / height);
+            let G = column / width * (255 - green) * (row / height);
+            let B = row / height * blue;
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         }
         // increase column
