@@ -72,5 +72,11 @@
     top: 415px;
     width: 500px;
     height: 125px;
-    background-color: rgb(0, 0, 0);
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(0, 55, 255);
+}
+.square {
+    width: 1px;
+    height: 1px;
 }
