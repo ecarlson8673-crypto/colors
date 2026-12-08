@@ -25,14 +25,14 @@
 
 function changePicker() {
     const width = 500 / 4;
-    const height = 125 / 4;
-    let row = 1;
+    const height = Math.ceil(125 / 4);
+    let row = height;
     let column = 0;
     for (let i = 0; i < width * height; i++) {
         // if column at end increase row
         if (column == width) {
             column = 0;
-            row++;
+            row--;
         }
         if (red > green && red > blue) {
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${((row / height) * red)}, ${((column / width) * (255 - green))}, ${((column / width) * (255 - blue))})`;
