@@ -35,11 +35,20 @@ function changePicker() {
             row++;
         }
         if (red > green && red > blue) {
-            document.getElementById(`${i}`).style.backgroundColor = `rgb(${((row / height) * red)}, ${((column / width) * (255 - green - (row / height * 255)))}, ${((column / width) * (255 - blue - (row / height * 255)))})`;
+            let R = row / height * red;
+            let G = column / width * (255 - green - (row / height * 255));
+            let B = column / width * (255 - blue - (row / height * 255));
+            document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         } else if (green > red && green > blue) {
-            document.getElementById(`${i}`).style.backgroundColor = `rgb(${(column / width * (255 - red - (row / height * 255)))}, ${(row / height * green)}, ${(column / width * (255 - blue - (row / height * 255)))})`;
+            let R = column / width * (255 - red - (row / height * 255));
+            let G = row / height * green;
+            let B = column / width * (255 - blue - (row / height * 255));
+            document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         } else if (blue > red && blue > green) {
-            document.getElementById(`${i}`).style.backgroundColor = `rgb(${(column / width * (255 - red - (row / height * 255)))}, ${(column / width * (255 - green - (row / height * 255)))}, ${(row / height * blue)})`;
+            let R = column / width * (255 - red - (row / height * 255));
+            let G = column / width * (255 - green - (row / height * 255));
+            let B = row / height * blue;
+            document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         }
         // increase column
         column++;
