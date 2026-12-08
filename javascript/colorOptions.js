@@ -43,14 +43,14 @@ function changePicker() {
             let B = (UR[2] * (1 - (row / height))) - L[2];
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         } else if (green > red && green > blue) {
-            let R = ;
-            let G = ;
-            let B = ;
+            let R = 0;
+            let G = 0;
+            let B = 0;
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         } else if (blue > red && blue > green) {
-            let R = ;
-            let G = ;
-            let B = ;
+            let R = 0;
+            let G = 0;
+            let B = 0;
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         }
         // increase column
