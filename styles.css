@@ -83,7 +83,8 @@
 /* the current color that is being displayed from the color options */
 #currentColor {
     position: absolute;
-
+    left: 0px;
+    top: 0px;
     width: 5px;
     height: 5px;
     border-radius: 50%;
