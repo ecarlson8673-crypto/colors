@@ -34,4 +34,6 @@ document.getElementById("colorRange").oninput = function() {
     document.getElementById("blueAmount").innerHTML = blue;
     // update the example
     document.getElementById("displayColor").style.backgroundColor = `rgb(${red}, ${green}, ${blue})`;
+    // update picker
+    changePicker();
 }

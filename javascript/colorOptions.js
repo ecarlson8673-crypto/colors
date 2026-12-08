@@ -1,8 +1,8 @@
 // display the color options on the rectangle above the slider
 {
     // create all the elements in the rectangle
-    let width = 500;
-    let height = 125;
+    const width = 500;
+    const height = 125;
     let row = 1;
     let column = 0;
     for (let i = 0; i < width * height; i++) {
@@ -14,9 +14,24 @@
         // create element
         let div = document.createElement("div");
         div.classList.add("square");
+        div.id = `${i}`;
         div.style.backgroundColor = `rgb(${(row / height * (red))}, ${(column / width * (255 - green))}, ${(column / width * (255 - blue))})`;
         document.getElementById("pickColor").appendChild(div);
         // increase column
         column++;
+    }
+
+    function changePicker() {
+        row = 1;
+        column = 0;
+        for (let i = 0; i < width * height; i++) {
+            if (red > green && red > blue) {
+                document.getElementById(`${i}`).style.backgroundColor = `rgb(${(row / height * (red))}, ${(column / width * (green))}, ${(column / width * (blue))})`;
+            } else if (green > red && green > blue) {
+                document.getElementById(`${i}`).style.backgroundColor = `rgb(${(column / width * (red))}, ${(row / height * (green))}, ${(column / width * (blue))})`;
+            } else if (blue > red && blue > green) {
+                document.getElementById(`${i}`).style.backgroundColor = `rgb(${(column / width * (red))}, ${(column / width * (green))}, ${(row / height * (blue))})`;
+            }
+        }
     }
 }

@@ -74,7 +74,7 @@
     height: 125px;
     display: flex;
     flex-wrap: wrap;
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(161, 161, 161);
 }
 .square {
     width: 1px;
