@@ -4,36 +4,34 @@ document.getElementById("colorRange").oninput = function() {
     let value = this.value;
     // change the value of the colors accordingly
     if (value <= 255) {
-        red = 255;
-        green = value;
-        blue = 0;
+        hiddenRed = 255;
+        hiddenGreen = value;
+        hiddenBlue = 0;
     } else if (value <= 510) {
-        red = 510 - value;
-        green = 255;
-        blue = 0;
+        hiddenRed = 510 - value;
+        hiddenGreen = 255;
+        hiddenBlue = 0;
     } else if (value <= 765) {
-        red = 0;
-        green = 255;
-        blue = value - 510;
+        hiddenRed = 0;
+        hiddenGreen = 255;
+        hiddenBlue = value - 510;
     } else if (value <= 1020) {
-        red = 0;
-        green = 1020 - value;
-        blue = 255;
+        hiddenRed = 0;
+        hiddenGreen = 1020 - value;
+        hiddenBlue = 255;
     } else if (value <= 1275) {
-        red = value - 1020;
-        green = 0;
-        blue = 255;
+        hiddenRed = value - 1020;
+        hiddenGreen = 0;
+        hiddenBlue = 255;
     } else if (value <= 1530) {
-        red = 255;
-        green = 0;
-        blue = 1530 - value;
+        hiddenRed = 255;
+        hiddenGreen = 0;
+        hiddenBlue = 1530 - value;
     }
     // update vaiables that store the value of the color
     document.getElementById("redAmount").innerHTML = red;
     document.getElementById("greenAmount").innerHTML = green;
     document.getElementById("blueAmount").innerHTML = blue;
-    // update the example
-    document.getElementById("displayColor").style.backgroundColor = `rgb(${red}, ${green}, ${blue})`;
-    // update picker
+    // update picker and update example
     changePicker();
 }

@@ -83,5 +83,10 @@
 /* the current color that is being displayed from the color options */
 #currentColor {
     position: absolute;
-    
+
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    border-style: solid;
+    border-color: rgb(255, 255, 255);
 }
