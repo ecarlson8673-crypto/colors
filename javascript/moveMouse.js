@@ -8,7 +8,7 @@ function mouseMove(event) {
 // check if the mouse is pressed and color needs to be changed
 document.addEventListener("mousedown", mouseDown);
 function mouseDown() {
-    let leftBound = document.getElementById("pickColor").getBoundingRect().left;
-    let topBound = document.getElementById("pickColor").getBoundingRect().top;
+    let leftBound = document.getElementById("pickColor").getBoundingClientRect().left;
+    let topBound = document.getElementById("pickColor").getBoundingClientRect().top;
     document.getElementById("ex").innerHTML = leftBound + ", " + topBound;
 }
