@@ -1,8 +1,8 @@
 // display the color options on the rectangle above the slider
 {
     // create all the elements in the rectangle
-    const width = 500;
-    const height = 125;
+    const width = 500 / 4;
+    const height = 125 / 4;
     let row = 1;
     let column = 0;
     for (let i = 0; i < width * height; i++) {
@@ -24,8 +24,8 @@
 }
 
 function changePicker() {
-    const width = 500;
-    const height = 125;
+    const width = 500 / 4;
+    const height = 125 / 4;
     let row = 1;
     let column = 0;
     for (let i = 0; i < width * height; i++) {
