@@ -14,8 +14,8 @@ function mouseDown() {
     let height = document.getElementById("pickColor").getBoundingClientRect().height;
     // check if mouse if over the picker
     if (mouseX > leftBound && mouseX < width + leftBound && mouseY > topBound && mouseY < height + topBound) {
-        document.getElementById("currentColor").style.left = mouseX;
-        document.getElementById("currentColor").style.top = mouseY;
+        document.getElementById("currentColor").style.left = `${mouseX}px`;
+        document.getElementById("currentColor").style.top = `${mouseY}px`;
         document.getElementById("ex").innerHTML = "over";
     } else {
         document.getElementById("ex").innerHTML = "not over";
