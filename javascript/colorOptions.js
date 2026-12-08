@@ -8,6 +8,7 @@
     for (let i = 0; i < width * height; i++) {
         // if column at end increase row
         if (column == width) {
+            column = 0;
             row++;
         }
         // create element
