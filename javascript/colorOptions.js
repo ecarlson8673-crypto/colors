@@ -14,7 +14,7 @@
         // create element
         let div = document.createElement("div");
         div.classList.add("square");
-        div.style.backgroundColor = `rgb(${(red - (row / height * 255)) / height}, ${(green - (column / width * 255)) / width}, ${(blue - (column / width * 255)) / width})`;
+        div.style.backgroundColor = `rgb(${(red - (row / height * 255)) / (row / height)}, ${(green - (column / width * 255)) / (column / width)}, ${(blue - (column / width * 255)) / (column / width)})`;
         document.getElementById("pickColor").appendChild(div);
         // increase column
         column++;
