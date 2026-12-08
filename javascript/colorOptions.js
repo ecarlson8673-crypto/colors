@@ -28,6 +28,9 @@ function changePicker() {
     const height = Math.ceil(125 / 4);
     let row = 1;
     let column = 0;
+    let L = [0, 0, 0];
+    let UR = [255, 255, 255];
+    let BR = [red, green, blue];
     for (let i = 0; i < width * height; i++) {
         // if column at end increase row
         if (column == width) {
@@ -35,19 +38,19 @@ function changePicker() {
             row++;
         }
         if (red > green && red > blue) {
-            let R = row / height * red;
-            let G = column / width * (255 - green - (column / width * 255));
-            let B = column / width * (255 - blue - (column / width * 255));
+            let R = (BR[0] * (row / height)) - (L[0] * (column / width));
+            let G = (UR[1] * (1 - (row / height))) - L[1];
+            let B = (UR[2] * (1 - (row / height))) - L[2];
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         } else if (green > red && green > blue) {
-            let R = column / width * (255 - red - (row / height * 255));
-            let G = row / height * green;
-            let B = column / width * (255 - blue - (row / height * 255));
+            let R = ;
+            let G = ;
+            let B = ;
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         } else if (blue > red && blue > green) {
-            let R = column / width * (255 - red - (row / height * 255));
-            let G = column / width * (255 - green - (row / height * 255));
-            let B = row / height * blue;
+            let R = ;
+            let G = ;
+            let B = ;
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         }
         // increase column
