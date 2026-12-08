@@ -39,8 +39,8 @@ function changePicker() {
             let G = column / width * (255 - green) * (row / height);
             let B = column / width * (255 - blue) * (row / height);*/
             let R = row / height * red;
-            let G = row / height * ((1 - (column / width) * (green / 255)) * (green)) + ((column / width * 255) * (row / height));
-            let B = column / width * (255 - blue) * (row / height);
+            let G = row / height * ((1 - (column / width) * (green / 255)) * green) + ((column / width * 255) * (row / height));
+            let B = row / height * ((1 - (column / width) * (blue / 255)) * blue) + ((column / width * 255) * (row / height));
             /*
             Black                Black
 
