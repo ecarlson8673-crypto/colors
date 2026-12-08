@@ -27,11 +27,11 @@ function changePicker() {
     const width = 500 / 4;
     const height = 128 / 4;
     let row = 1;
-    let column = 0;
+    let column = width;
     for (let i = 0; i < width * height; i++) {
         // if column at end increase row
-        if (column == width) {
-            column = 0;
+        if (column == 0) {
+            column = width;
             row++;
         }
         if (red > green && red > blue) {
@@ -60,6 +60,6 @@ function changePicker() {
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         }
         // increase column
-        column++;
+        column--;
     }
 }
