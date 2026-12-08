@@ -10,5 +10,11 @@ document.addEventListener("mousedown", mouseDown);
 function mouseDown() {
     let leftBound = document.getElementById("pickColor").getBoundingClientRect().left;
     let topBound = document.getElementById("pickColor").getBoundingClientRect().top;
-    document.getElementById("ex").innerHTML = leftBound + ", " + topBound;
+    let width = document.getElementById("pickColor").getBoundingClientRect().width;
+    let height = document.getElementById("pickColor").getBoundingClientRect().height;
+    // check if mouse if over the picker
+    if (mouseX > leftBound && mouseX < width + leftBound && mouseY > topBound && mouseY < height + topBound) {
+        document.getElementById("currentColor").style.left = mouseX;
+        document.getElementById("currentColor").style.top = mouseY;
+    }
 }
