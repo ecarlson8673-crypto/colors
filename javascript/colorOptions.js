@@ -14,7 +14,7 @@
         // create element
         let div = document.createElement("div");
         div.classList.add("square");
-        div.id = `${i}`;
+        div.id = i;
         div.style.backgroundColor = `rgb(${(row / height * (red))}, ${(column / width * (255 - green))}, ${(column / width * (255 - blue))})`;
         document.getElementById("pickColor").appendChild(div);
         // increase column
@@ -28,6 +28,8 @@ function changePicker() {
     const height = 125;
     let row = 1;
     let column = 0;
+    document.getElementById("color").innerHTML = "WOrked";
+    /*
     for (let i = 0; i < width * height; i++) {
         if (red > green && red > blue) {
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${(row / height * (red))}, ${(column / width * (green))}, ${(column / width * (blue))})`;
@@ -37,4 +39,5 @@ function changePicker() {
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${(column / width * (red))}, ${(column / width * (green))}, ${(row / height * (blue))})`;
         }
     }
+    */
 }
