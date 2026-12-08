@@ -39,8 +39,14 @@ function changePicker() {
             let G = column / width * (255 - green) * (row / height);
             let B = column / width * (255 - blue) * (row / height);*/
             let R = row / height * red;
-            let G = (column / width * green) + (row / height * (green - 255)) - (row / height * 255);
+            let G = (row / height) * (column / width) * (255) - (((1 - column / width) * green) * (row / height * green));
             let B = column / width * (255 - blue) * (row / height);
+            /*
+            Black                Black
+
+
+            r, g, b              white
+            */
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         } else if (green > red && green > blue) {
             let R = column / width * (255 - red) * (row / height);
