@@ -35,9 +35,9 @@ function changePicker() {
             row++;
         }
         if (red > green && red > blue) {
-            let R = row / height * red * (column / width);
-            let G = column / width * (255 - green - (row / height * 255));
-            let B = column / width * (255 - blue - (row / height * 255));
+            let R = row / height * red;
+            let G = column / width * (255 - green - (column / width * 255));
+            let B = column / width * (255 - blue - (column / width * 255));
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         } else if (green > red && green > blue) {
             let R = column / width * (255 - red - (row / height * 255));
@@ -54,3 +54,15 @@ function changePicker() {
         column++;
     }
 }
+
+/* thinking
+0, 0, 0                         255, 255, 255
+
+
+
+
+0, 0, 0                         255, 0, 0
+
+0, 0, 0            125, 125, 125             255, 255, 255
+
+*/
