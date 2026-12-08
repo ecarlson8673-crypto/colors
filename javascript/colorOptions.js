@@ -8,13 +8,13 @@
     for (let i = 0; i < width * height; i++) {
         // if column at end increase row
         if (column == width) {
-            column = 0;
+            column = 1;
             row++;
         }
         // create element
         let div = document.createElement("div");
         div.classList.add("square");
-        div.style.backgroundColor = `rgb(${(red - (row / height * 255)) / (row / height)}, ${(green - (column / width * 255)) / (column / width)}, ${(blue - (column / width * 255)) / (column / width)})`;
+        div.style.backgroundColor = `rgb(${(red - (row / height * 255)) / (row / height)}, ${((column / width * 255) - green) / (column / width)}, ${((column / width * 255) - blue) / (column / width)})`;
         document.getElementById("pickColor").appendChild(div);
         // increase column
         column++;
