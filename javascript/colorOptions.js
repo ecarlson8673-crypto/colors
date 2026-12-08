@@ -35,11 +35,11 @@ function changePicker() {
             row++;
         }
         if (red > green && red > blue) {
-            document.getElementById(`${i}`).style.backgroundColor = `rgb(${(row / height * (red))}, ${(column / width * (green))}, ${(column / width * (blue))})`;
+            document.getElementById(`${i}`).style.backgroundColor = `rgb(${(row / height * (red))}, ${(column / width * (255 - green))}, ${(column / width * (255 - blue))})`;
         } else if (green > red && green > blue) {
-            document.getElementById(`${i}`).style.backgroundColor = `rgb(${(column / width * (red))}, ${(row / height * (green))}, ${(column / width * (blue))})`;
+            document.getElementById(`${i}`).style.backgroundColor = `rgb(${(column / width * (255 - red))}, ${(row / height * (green))}, ${(column / width * (255 - blue))})`;
         } else if (blue > red && blue > green) {
-            document.getElementById(`${i}`).style.backgroundColor = `rgb(${(column / width * (red))}, ${(column / width * (green))}, ${(row / height * (blue))})`;
+            document.getElementById(`${i}`).style.backgroundColor = `rgb(${(column / width * (255 - red))}, ${(column / width * (255 - green))}, ${(row / height * (blue))})`;
         }
         // increase column
         column++;
