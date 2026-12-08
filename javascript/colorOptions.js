@@ -2,7 +2,7 @@
 {
     // create all the elements in the rectangle
     const width = 500 / 4;
-    const height = Math.floor(125 / 4);
+    const height = 128 / 4;
     let row = 1;
     let column = 0;
     for (let i = 0; i < width * height; i++) {
@@ -25,12 +25,9 @@
 
 function changePicker() {
     const width = 500 / 4;
-    const height = Math.floor(125 / 4);
+    const height = 128 / 4;
     let row = 1;
     let column = 0;
-    let L = [0, 0, 0];
-    let UR = [255, 255, 255];
-    let BR = [red, green, blue];
     for (let i = 0; i < width * height; i++) {
         // if column at end increase row
         if (column == width) {
@@ -38,9 +35,12 @@ function changePicker() {
             row++;
         }
         if (red > green && red > blue) {
-            let R = row / height * red;
+            /*let R = row / height * red;
             let G = column / width * (255 - green) * (row / height);
-            let B = column / width * (255 - blue) * (row / height);
+            let B = column / width * (255 - blue) * (row / height);*/
+            let R = row / height * red;
+            let G = row / height * green;
+            let B = row / height * blue;
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         } else if (green > red && green > blue) {
             let R = column / width * (255 - red) * (row / height);
@@ -57,15 +57,3 @@ function changePicker() {
         column++;
     }
 }
-
-/* thinking
-0, 0, 0                         255, 255, 255
-
-
-
-
-0, 0, 0                         255, 0, 0
-
-0, 0, 0            125, 125, 125             255, 255, 255
-
-*/

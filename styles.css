@@ -71,10 +71,10 @@
     left: calc(50% - 250px);
     top: 415px;
     width: 500px;
-    height: 125px;
+    height: 128px;
     display: flex;
     flex-wrap: wrap;
-    background-color: rgb(144, 144, 144);
+    background-color: rgb(255, 0, 0);
 }
 .square {
     width: 4px;
