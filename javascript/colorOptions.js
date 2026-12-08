@@ -35,19 +35,13 @@ function changePicker() {
             row++;
         }
         if (red > green && red > blue) {
-            document.getElementById(`${i}`).style.backgroundColor = `rgb(${(row / height * (red))}, ${(column / width * (255 - green))}, ${(column / width * (255 - blue))})`;
+            document.getElementById(`${i}`).style.backgroundColor = `rgb(${((row / height) * red)}, ${((column / width) * (255 - green))}, ${((column / width) * (255 - blue))})`;
         } else if (green > red && green > blue) {
-            document.getElementById(`${i}`).style.backgroundColor = `rgb(${(column / width * (255 - red))}, ${(row / height * (green))}, ${(column / width * (255 - blue))})`;
+            document.getElementById(`${i}`).style.backgroundColor = `rgb(${(column / width * (255 - red))}, ${(row / height * green)}, ${(column / width * (255 - blue))})`;
         } else if (blue > red && blue > green) {
-            document.getElementById(`${i}`).style.backgroundColor = `rgb(${(column / width * (255 - red))}, ${(column / width * (255 - green))}, ${(row / height * (blue))})`;
+            document.getElementById(`${i}`).style.backgroundColor = `rgb(${(column / width * (255 - red))}, ${(column / width * (255 - green))}, ${(row / height * blue)})`;
         }
         // increase column
         column++;
     }
-    document.getElementById("ex").innerHTML = "Worked";
 }
-
-red = 0;
-green = 255;
-blue = 0;
-changePicker();
