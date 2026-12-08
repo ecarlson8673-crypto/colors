@@ -28,8 +28,7 @@ function changePicker() {
     const height = 125;
     let row = 1;
     let column = 0;
-    document.getElementById("color").innerHTML = "WOrked";
-    /*
+    document.getElementById("ex").innerHTML = "Worked";
     for (let i = 0; i < width * height; i++) {
         if (red > green && red > blue) {
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${(row / height * (red))}, ${(column / width * (green))}, ${(column / width * (blue))})`;
@@ -39,5 +38,4 @@ function changePicker() {
             document.getElementById(`${i}`).style.backgroundColor = `rgb(${(column / width * (red))}, ${(column / width * (green))}, ${(row / height * (blue))})`;
         }
     }
-    */
 }
