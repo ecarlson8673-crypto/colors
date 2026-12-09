@@ -28,13 +28,13 @@ function mouseUp() {
 // check if mouse is down to change color
 setInterval(changeColor, 10);
 function changeColor() {
+    let leftBound = document.getElementById("pickColor").getBoundingClientRect().left;
+    let topBound = document.getElementById("pickColor").getBoundingClientRect().top;
+    let width = document.getElementById("pickColor").getBoundingClientRect().width;
+    let height = document.getElementById("pickColor").getBoundingClientRect().height;
+    let currentColorX = document.getElementById("currentColor").getBoundingClientRect().left;
+    let currentColorY = document.getElementById("currentColor").getBoundingClientRect().top;
     if (mouseIsDown == true && moveCurrentColor == true) {
-        let leftBound = document.getElementById("pickColor").getBoundingClientRect().left;
-        let topBound = document.getElementById("pickColor").getBoundingClientRect().top;
-        let width = document.getElementById("pickColor").getBoundingClientRect().width;
-        let height = document.getElementById("pickColor").getBoundingClientRect().height;
-        let currentColorX = document.getElementById("currentColor").getBoundingClientRect().left;
-        let currentColorY = document.getElementById("currentColor").getBoundingClientRect().top;
         // check if mouse if over the picker
         if (mouseX > leftBound && mouseX < width + leftBound) {
             document.getElementById("currentColor").style.left = `${mouseX - 5}px`;
