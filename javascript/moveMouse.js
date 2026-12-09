@@ -51,5 +51,6 @@ function changeColor() {
         offsetR = 255 - R;
         offsetG = 255 - G;
         offsetB = 255 - B;
+        document.getElementById("ex").innerHTML = offsetR + " " + offsetG + " " + offsetB;
     }
 }
