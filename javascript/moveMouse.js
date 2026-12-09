@@ -12,7 +12,7 @@ function mouseDown() {
 }
 
 // check if the mouse has been released
-document.getElementById("mouseup", mouseUp);
+document.addEventListener("mouseup", mouseUp);
 function mouseUp() {
     mouseIsDown = false;
 }
@@ -27,8 +27,8 @@ function changeColor() {
         let height = document.getElementById("pickColor").getBoundingClientRect().height;
         // check if mouse if over the picker
         if (mouseX > leftBound && mouseX < width + leftBound && mouseY > topBound && mouseY < height + topBound) {
-            document.getElementById("currentColor").style.left = `${mouseX}px`;
-            document.getElementById("currentColor").style.top = `${mouseY}px`;
+            document.getElementById("currentColor").style.left = `${mouseX - 4}px`;
+            document.getElementById("currentColor").style.top = `${mouseY - 4}px`;
             document.getElementById("ex").innerHTML = "over";
         } else {
             document.getElementById("ex").innerHTML = "not over";
