@@ -26,12 +26,10 @@ function changeColor() {
         let width = document.getElementById("pickColor").getBoundingClientRect().width;
         let height = document.getElementById("pickColor").getBoundingClientRect().height;
         // check if mouse if over the picker
-        if (mouseX > leftBound && mouseX < width + leftBound && mouseY > topBound && mouseY < height + topBound) {
-            document.getElementById("currentColor").style.left = `${mouseX - 4}px`;
+        if (mouseX > leftBound && mouseX < width + leftBound) {
             document.getElementById("currentColor").style.top = `${mouseY - 4}px`;
-            document.getElementById("ex").innerHTML = "over";
-        } else {
-            document.getElementById("ex").innerHTML = "not over";
+            if (mouseY > topBound && mouseY < height + topBound) {
+            document.getElementById("currentColor").style.left = `${mouseX - 4}px`;
         }
     }
 }
