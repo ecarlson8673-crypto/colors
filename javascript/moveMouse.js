@@ -28,7 +28,7 @@ function mouseUp() {
 // check if mouse is down to change color
 setInterval(changeColor, 10);
 function changeColor() {
-    if (mouseIsDown == true) {
+    if (mouseIsDown == true && moveCurrentColor == true) {
         let leftBound = document.getElementById("pickColor").getBoundingClientRect().left;
         let topBound = document.getElementById("pickColor").getBoundingClientRect().top;
         let width = document.getElementById("pickColor").getBoundingClientRect().width;
