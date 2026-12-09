@@ -43,8 +43,8 @@ function changeColor() {
             document.getElementById("currentColor").style.top = `${mouseY - 5}px`;
         }
         // change the color displayed
-        let left = width / (currentColorX + 5 - leftBound) / 125;
-        let top = height / (currentColorY + 5 - topBound) / 32;
+        let left = width / (currentColorX + 5 - leftBound) * 125;
+        let top = height / (currentColorY + 5 - topBound) * 32;
         let R = top * ((1 - left * (red / 255)) * red) + ((left * 255) * top);
         let G = top * ((1 - left * (green / 255)) * green) + ((left * 255) * top);
         let B = top * ((1 - left * (blue / 255)) * blue) + ((left * 255) * top);
