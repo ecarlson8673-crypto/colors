@@ -33,6 +33,8 @@ function changeColor() {
         let topBound = document.getElementById("pickColor").getBoundingClientRect().top;
         let width = document.getElementById("pickColor").getBoundingClientRect().width;
         let height = document.getElementById("pickColor").getBoundingClientRect().height;
+        let currentColorX = document.getElementById("currentColor").getBoundingClientRect().left;
+        let currentColorY = document.getElementById("currentColor").getBoundingClientRect().top;
         // check if mouse if over the picker
         if (mouseX > leftBound && mouseX < width + leftBound) {
             document.getElementById("currentColor").style.left = `${mouseX - 5}px`;
@@ -40,5 +42,14 @@ function changeColor() {
         if (mouseY > topBound && mouseY < height + topBound) {
             document.getElementById("currentColor").style.top = `${mouseY - 5}px`;
         }
+        // change the color displayed
+        let left = width / (currentColorX + 5 - leftBound) / 125;
+        let top = height / (currentColorY + 5 - topBound) / 32;
+        let R = top * ((1 - left * (red / 255)) * red) + ((left * 255) * top);
+        let G = top * ((1 - left * (green / 255)) * green) + ((left * 255) * top);
+        let B = top * ((1 - left * (blue / 255)) * blue) + ((left * 255) * top);
+        offsetR = 255 - R;
+        offsetG = 255 - G;
+        offsetB = 255 - B;
     }
 }
