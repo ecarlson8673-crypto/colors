@@ -28,7 +28,8 @@ function changeColor() {
         // check if mouse if over the picker
         if (mouseX > leftBound && mouseX < width + leftBound) {
             document.getElementById("currentColor").style.top = `${mouseY - 4}px`;
-            if (mouseY > topBound && mouseY < height + topBound) {
+        }
+        if (mouseY > topBound && mouseY < height + topBound) {
             document.getElementById("currentColor").style.left = `${mouseX - 4}px`;
         }
     }
