@@ -29,9 +29,9 @@ document.getElementById("colorRange").oninput = function() {
         blue = 1530 - value;
     }
     // update vaiables that store the value of the color
-    document.getElementById("redAmount").innerHTML = red - offsetR;
-    document.getElementById("greenAmount").innerHTML = green - offsetG;
-    document.getElementById("blueAmount").innerHTML = blue - offsetB;
+    document.getElementById("redAmount").innerHTML = Math.round(red - offsetR);
+    document.getElementById("greenAmount").innerHTML = Math.round(green - offsetG);
+    document.getElementById("blueAmount").innerHTML = Math.round(blue - offsetB);
     // update picker
     changePicker();
     // update example
