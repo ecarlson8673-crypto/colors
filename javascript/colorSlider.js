@@ -35,5 +35,8 @@ document.getElementById("colorRange").oninput = function() {
     // update picker
     changePicker();
     // update example
-    document.getElementById("displayColor").style.backgroundColor = `rgb(${red - offsetR}, ${green - offsetG}, ${blue - offsetB})`;
+    let R = Math.round(red - offsetR);
+    let G = Math.round(green - offsetG);
+    let B = Math.round(blue - offsetB);
+    document.getElementById("displayColor").style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
 }
