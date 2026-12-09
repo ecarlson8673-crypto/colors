@@ -9,12 +9,20 @@ function mouseMove(event) {
 document.addEventListener("mousedown", mouseDown);
 function mouseDown() {
     mouseIsDown = true;
+    let leftBound = document.getElementById("pickColor").getBoundingClientRect().left;
+    let topBound = document.getElementById("pickColor").getBoundingClientRect().top;
+    let width = document.getElementById("pickColor").getBoundingClientRect().width;
+    let height = document.getElementById("pickColor").getBoundingClientRect().height;
+    if (mouseX > leftBound && mouseX < width + leftBound && mouseY > topBound && mouseY < height + topBound) {
+        moveCurrentColor = true;
+    }
 }
 
 // check if the mouse has been released
 document.addEventListener("mouseup", mouseUp);
 function mouseUp() {
     mouseIsDown = false;
+    moveCurrentColor = false;
 }
 
 // check if mouse is down to change color
