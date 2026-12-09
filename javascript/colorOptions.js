@@ -41,4 +41,5 @@ function changePicker() {
         // increase column
         column++;
     }
+    changeColor();
 }

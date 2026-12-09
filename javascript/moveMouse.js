@@ -42,15 +42,15 @@ function changeColor() {
         if (mouseY > topBound && mouseY < height + topBound) {
             document.getElementById("currentColor").style.top = `${mouseY - 5}px`;
         }
-        // change the color displayed
-        let left = (currentColorX + 5 - leftBound) / width;// * 125;
-        let top = (currentColorY + 5 - topBound) / height;// * 32;
-        let R = top * ((1 - left * (red / 255)) * red) + ((left * 255) * top);
-        let G = top * ((1 - left * (green / 255)) * green) + ((left * 255) * top);
-        let B = top * ((1 - left * (blue / 255)) * blue) + ((left * 255) * top);
-        offsetR = red - R;
-        offsetG = green - G;
-        offsetB = blue - B;
-        document.getElementById("ex").innerHTML = offsetR + " " + offsetG + " " + offsetB;
     }
+    // change the color displayed
+    let left = (currentColorX + 5 - leftBound) / width;// * 125;
+    let top = (currentColorY + 5 - topBound) / height;// * 32;
+    let R = top * ((1 - left * (red / 255)) * red) + ((left * 255) * top);
+    let G = top * ((1 - left * (green / 255)) * green) + ((left * 255) * top);
+    let B = top * ((1 - left * (blue / 255)) * blue) + ((left * 255) * top);
+    offsetR = red - R;
+    offsetG = green - G;
+    offsetB = blue - B;
+    document.getElementById("ex").innerHTML = offsetR + " " + offsetG + " " + offsetB;
 }
