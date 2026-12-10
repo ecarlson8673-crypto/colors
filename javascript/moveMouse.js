@@ -11,8 +11,8 @@ function mouseDown() {
     mouseIsDown = true;
     let leftBound = document.getElementById("pickColor").getBoundingClientRect().left;
     let topBound = document.getElementById("pickColor").getBoundingClientRect().top;
-    let width = document.getElementById("pickColor").getBoundingClientRect().width + 3;
-    let height = document.getElementById("pickColor").getBoundingClientRect().height + 3;
+    let width = document.getElementById("pickColor").getBoundingClientRect().width + 1;
+    let height = document.getElementById("pickColor").getBoundingClientRect().height + 1;
     if (mouseX > leftBound && mouseX < width + leftBound && mouseY > topBound && mouseY < height + topBound) {
         moveCurrentColor = true;
     }
@@ -29,17 +29,17 @@ function mouseUp() {
 setInterval(changeColor, 10);
 function changeColor() {
     let leftBound = document.getElementById("pickColor").getBoundingClientRect().left;
-    let topBound = document.getElementById("pickColor").getBoundingClientRect().top - document.body.scrollTop;
+    let topBound = document.getElementById("pickColor").getBoundingClientRect().top - window.scrollTop;
     let width = document.getElementById("pickColor").getBoundingClientRect().width;
     let height = document.getElementById("pickColor").getBoundingClientRect().height;
     let currentColorX = document.getElementById("currentColor").getBoundingClientRect().left;
     let currentColorY = document.getElementById("currentColor").getBoundingClientRect().top;
     if (mouseIsDown == true && moveCurrentColor == true) {
         // check if mouse if over the picker
-        if (mouseX > leftBound && mouseX < width + 3 + leftBound) {
+        if (mouseX > leftBound && mouseX < width + 1 + leftBound) {
             document.getElementById("currentColor").style.left = `${mouseX - 5}px`;
         }
-        if (mouseY > topBound && mouseY < height + 3 + topBound) {
+        if (mouseY > topBound && mouseY < height + 1 + topBound) {
             document.getElementById("currentColor").style.top = `${mouseY - 5}px`;
         }
     }
