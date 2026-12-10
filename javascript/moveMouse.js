@@ -2,7 +2,7 @@
 document.addEventListener("mousemove", mouseMove);
 function mouseMove(event) {
     mouseX = event.clientX;
-    mouseY = event.clientY;
+    mouseY = event.clientY + window.scrollY;
 }
 
 // check if the mouse is pressed and color needs to be changed
@@ -33,7 +33,7 @@ function changeColor() {
     let width = document.getElementById("pickColor").getBoundingClientRect().width;
     let height = document.getElementById("pickColor").getBoundingClientRect().height;
     let currentColorX = document.getElementById("currentColor").getBoundingClientRect().left;
-    let currentColorY = document.getElementById("currentColor").getBoundingClientRect().top;
+    let currentColorY = document.getElementById("currentColor").getBoundingClientRect().top + window.scrollY;
     if (mouseIsDown == true && moveCurrentColor == true) {
         // check if mouse if over the picker
         if (mouseX > leftBound && mouseX < width + 1 + leftBound) {
