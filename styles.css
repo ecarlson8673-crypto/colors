@@ -64,6 +64,24 @@
     background: rgb(0, 0, 0);
     cursor: pointer;
 }
+#sliderR {
+    position: absolute;
+    left: calc(50% - 250px);
+    top: 625px;
+    width: 100px;
+}
+#sliderG {
+    position: absolute;
+    left: calc(50% - 50px);
+    top: 625px;
+    width: 100px;
+}
+#sliderB {
+    position: absolute;
+    left: calc(50% + 150px);
+    top: 625px;
+    width: 100px;
+}
 
 /* pick a color with same shade */
 #pickColor {
