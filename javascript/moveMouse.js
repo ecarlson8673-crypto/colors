@@ -1,3 +1,12 @@
+{
+    // start the circle for picking the color from the options in the lower left corner
+    let leftBound = document.getElementById("pickColor").getBoundingClientRect().left;
+    let bottomBound = document.getElementById("pickColor").getBoundingClientRect().bottom;
+    document.getElementById("currentColor").style.left = `${leftBound}px`;
+    document.getElementById("currentColor").style.bottom = `${bottomBound}px`;
+    
+}
+
 // this checks if the user is holding the mouse down to change the color
 document.addEventListener("mousemove", mouseMove);
 function mouseMove(event) {
