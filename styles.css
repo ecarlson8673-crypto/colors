@@ -69,18 +69,27 @@
     left: calc(50% - 250px);
     top: 650px;
     width: 100px;
+    height: 14px;
+    border-radius: 7px;
+    background: rgb(255, 0, 0);
 }
 #sliderG {
     position: absolute;
     left: calc(50% - 50px);
     top: 650px;
     width: 100px;
+    height: 14px;
+    border-radius: 7px;
+    background: rgb(0, 255, 0);
 }
 #sliderB {
     position: absolute;
     left: calc(50% + 150px);
     top: 650px;
     width: 100px;
+    height: 14px;
+    border-radius: 7px;
+    background: rgb(0, 0, 255);
 }
 
 #titleR {
