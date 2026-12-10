@@ -31,6 +31,12 @@
         var mouseIsDown = false;
         // check if the mouse was over the color options when it went down
         var moveCurrentColor = false;
+
+        // start the circle for picking the color from the options in the lower left corner
+        let leftBound = document.getElementById("pickColor").getBoundingClientRect().left;
+        let bottomBound = document.getElementById("pickColor").getBoundingClientRect().bottom;
+        document.getElementById("currentColor").style.left = `${leftBound - 5}px`;
+        document.getElementById("currentColor").style.bottom = `${bottomBound - 5}px`;
     </script>
     <script src="javascript/moveMouse.js"></script>
     <script src="javascript/colorSlider.js"></script>
