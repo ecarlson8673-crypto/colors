@@ -43,7 +43,7 @@
         // start the circle for picking the color from the options in the lower left corner
         {
             let leftBound = document.getElementById("pickColor").getBoundingClientRect().left;
-            let topBound = document.getElementById("pickColor").getBoundingClientRect().top;
+            let topBound = document.getElementById("pickColor").getBoundingClientRect().top + window.scrollY;
             let height = document.getElementById("pickColor").getBoundingClientRect().height;
             document.getElementById("currentColor").style.left = `${leftBound - 5}px`;
             document.getElementById("currentColor").style.top = `${topBound - 5 + height}px`;
