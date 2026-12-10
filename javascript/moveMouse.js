@@ -61,6 +61,5 @@ function changeColor() {
     offsetR = red - R;
     offsetG = green - G;
     offsetB = blue - B;
-    document.getElementById("ex").innerHTML = Math.round(B) + " " + Math.round(G) + " " + Math.round(B);
     updateExample();
 }

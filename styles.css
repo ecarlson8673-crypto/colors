@@ -53,7 +53,7 @@
     height: 20px;
     outline: none;
     border-radius: 10px;
-    background: rgb(200, 200, 200);
+    background: linear-gradient(to right, rgb(255, 0, 0),rgb(255, 255, 0), rgb(0, 255, 0),rgb(0, 255, 255),rgb(0, 0, 255), rgb(255, 0, 255), rgb(255, 0, 0));
 }
 #colorRange::-webkit-slider-thumb {
     -webkit-appearance: none;
