@@ -94,6 +94,15 @@
     border-radius: 7px;
     background: rgb(0, 0, 255);
 }
+.slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 7px;
+    background: rgb(0, 0, 0);
+    cursor: pointer;
+}
 
 #titleR {
     position: absolute;
