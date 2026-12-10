@@ -68,15 +68,12 @@
 /* pick a color with same shade */
 #pickColor {
     position: absolute;
-    left: calc(50% - 255px);
+    left: calc(50% - 250px);
     top: 430px;
     width: 500px;
     height: 128px;
     display: flex;
     flex-wrap: wrap;
-    border-style: solid;
-    border-color: rgb(0, 0, 0);
-    border-width: 5px;
 }
 .square {
     width: 4px;
