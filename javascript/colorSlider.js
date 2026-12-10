@@ -34,6 +34,10 @@ document.getElementById("colorRange").oninput = function() {
     document.getElementById("blueAmount").innerHTML = Math.round(blue - offsetB);
     // update picker
     changePicker();
+    updateExample();
+}
+
+function updateExample() {
     // update example
     let R = Math.round(red - offsetR);
     let G = Math.round(green - offsetG);

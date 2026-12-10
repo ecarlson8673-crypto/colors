@@ -43,10 +43,3 @@ function changePicker() {
     }
     changeColor();
 }
-
-
-/*
-11:41 AMmustardo1973 in slack
-11:41 AMmustardo1973 under apps
-11:41 AMmustardo1973 whenever a project gets reviewed and accepted/rejected/sent back poobert sends you a dm about it
-*/
