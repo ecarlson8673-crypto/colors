@@ -9,9 +9,17 @@
         <div id="pickColor"></div>
 
         <!-- sliders for colors -->
-        <input type="range" min="0" max="1530" value="0" class="slider" id="colorRange">
+        <input type="range" min="0" max="1530" value="0" id="colorRange">
         <div id="color"><b>rgb(<span id="redAmount">255</span>, <span id="greenAmount">0</span>, <span id="blueAmount">0</span>)</b></div>
         
+        <!-- sliders for rgb -->
+        <div id="titleR">Red</div>
+        <input type="range" min="0" max="255" value="255" id="sliderR">
+        <div id="titleG">Green</div>
+        <input type="range" min="0" max="255" value="255" id="sliderG">
+        <div id="titleB">Blue</div>
+        <input type="range" min="0" max="255" value="255" id="sliderB">
+
         <div id="currentColor"></div>
         <div id="ex"></div>
     </body>
@@ -40,7 +48,6 @@
             document.getElementById("currentColor").style.left = `${leftBound - 5}px`;
             document.getElementById("currentColor").style.top = `${topBound - 5 + height}px`;
         }
-        document.getElementById("ex").innerHTML = window.innerWidth + " " + window.innerHeight;
     </script>
     <script src="javascript/colorSlider.js"></script>
     <script src="javascript/colorOptions.js"></script>
