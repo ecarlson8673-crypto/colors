@@ -28,16 +28,16 @@ document.getElementById("colorRange").oninput = function() {
         green = 0;
         blue = 1530 - value;
     }
-    // update vaiables that store the value of the color
-    document.getElementById("redAmount").innerHTML = Math.round(red - offsetR);
-    document.getElementById("greenAmount").innerHTML = Math.round(green - offsetG);
-    document.getElementById("blueAmount").innerHTML = Math.round(blue - offsetB);
     // update picker
     changePicker();
     updateExample();
 }
 
 function updateExample() {
+    // update vaiables that store the value of the color
+    document.getElementById("redAmount").innerHTML = Math.round(red - offsetR);
+    document.getElementById("greenAmount").innerHTML = Math.round(green - offsetG);
+    document.getElementById("blueAmount").innerHTML = Math.round(blue - offsetB);
     // update example
     let R = Math.round(red - offsetR);
     let G = Math.round(green - offsetG);
