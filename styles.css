@@ -67,20 +67,36 @@
 #sliderR {
     position: absolute;
     left: calc(50% - 250px);
-    top: 625px;
+    top: 675px;
     width: 100px;
 }
 #sliderG {
     position: absolute;
     left: calc(50% - 50px);
-    top: 625px;
+    top: 675px;
     width: 100px;
 }
 #sliderB {
     position: absolute;
     left: calc(50% + 150px);
-    top: 625px;
+    top: 675px;
     width: 100px;
+}
+
+#titleR {
+    position: absolute;
+    left: calc(50% - 225px);
+    top: 650px;
+}
+#titleG {
+    position: absolute;
+    left: calc(50% - 25px);
+    top: 650px;
+}
+#titleB {
+    position: absolute;
+    left: calc(50% + 175px);
+    top: 650px;
 }
 
 /* pick a color with same shade */
