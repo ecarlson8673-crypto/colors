@@ -6,12 +6,15 @@
         <div id="background"></div>
         <div id="pickerBackground"></div>
         <div id="displayColor"></div>
-        <div id="pickColor"></div>
+        
+        <div id="color"><b>rgb(<span id="redAmount">255</span>, <span id="greenAmount">0</span>, <span id="blueAmount">0</span>)</b></div>
 
         <!-- sliders for colors -->
         <input type="range" min="0" max="1530" value="0" id="colorRange">
-        <div id="color"><b>rgb(<span id="redAmount">255</span>, <span id="greenAmount">0</span>, <span id="blueAmount">0</span>)</b></div>
-        
+
+        <div id="pickColor"></div>        
+        <div id="currentColor"></div>
+
         <!-- sliders for rgb -->
         <div id="titleR">Red</div>
         <input type="range" min="0" max="255" value="255" class="slider" id="sliderR">
@@ -20,9 +23,7 @@
         <div id="titleB">Blue</div>
         <input type="range" min="0" max="255" value="0" class="slider" id="sliderB">
 
-        <div id="currentColor"></div>
-
-        <button id="switchColorPicker">Switch</button>
+        <button id="switchColorPicker" onclick="switchColorPicker()">Switch</button>
         <div id="ex"></div>
     </body>
     <script>
@@ -41,6 +42,8 @@
         var mouseIsDown = false;
         // check if the mouse was over the color options when it went down
         var moveCurrentColor = false;
+        // current color picker on
+        var currentColorPicker = "fade";
 
         // start the circle for picking the color from the options in the lower left corner
         {
