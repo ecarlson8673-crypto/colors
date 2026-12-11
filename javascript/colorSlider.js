@@ -51,8 +51,8 @@ function updateText() {
         document.getElementById("blueAmountRGB").innerHTML = Math.round(blue - offsetB);
     } else if (readOutType == "hex") {
         // display the value of the color hex
-        /*document.getElementById("redAmountHEX").innerHTML = parseInt(hexString, Math.round(red - offsetR));
+        document.getElementById("redAmountHEX").innerHTML = parseInt(hexString, Math.round(red - offsetR));
         document.getElementById("greenAmountHEX").innerHTML = parseInt(hexString, Math.round(green - offsetG));
-        document.getElementById("blueAmountHEX").innerHTML = parseInt(hexString, Math.round(green - offsetG));*/
+        document.getElementById("blueAmountHEX").innerHTML = parseInt(hexString, Math.round(green - offsetG));
     }
 }
