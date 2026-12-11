@@ -48,7 +48,7 @@
     -webkit-appearance: none;
     position: absolute;
     left: calc(50% - 250px);
-    top: 575px;
+    top: 585px;
     width: 500px;
     height: 20px;
     outline: none;
@@ -100,6 +100,7 @@
     font-size: 23px;
     border-width: 3px;
     border-radius: 3px;
+    background-color: rgb(200, 200, 200);
 }
 #leftColorReadOut {
     position: absolute;
@@ -108,4 +109,5 @@
     font-size: 23px;
     border-width: 3px;
     border-radius: 3px;
+    background-color: rgb(200, 200, 200);
 }
