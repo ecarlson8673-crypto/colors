@@ -5,6 +5,9 @@ function rightColorReadOut() {
         readOutType = "hex";
         document.getElementById("hex").style.display = "";
     } else if (readOutType == "hex") {
+        readOutType = "hsl";
+        document.getElementById("hsl").style.display = "";
+    } else if (readOutType == "hsl") {
         readOutType = "rgb";
         document.getElementById("rgb").style.display = "";
     }
@@ -13,6 +16,9 @@ function rightColorReadOut() {
 function leftColorReadOut() {
     hideAllReadOut();
     if (readOutType == "rgb") {
+        readOutType = "hsl";
+        document.getElementById("hsl").style.display = "";
+    } else if (readOutType == "hsl") {
         readOutType = "hex";
         document.getElementById("hex").style.display = "";
     } else if (readOutType == "hex") {
@@ -24,4 +30,5 @@ function leftColorReadOut() {
 function hideAllReadOut() {
     document.getElementById("rgb").style.display = "none";
     document.getElementById("hex").style.display = "none";
+    document.getElementById("hsl").style.display = "none";
 }

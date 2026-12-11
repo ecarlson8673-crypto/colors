@@ -9,7 +9,8 @@
         
         <!-- the texts telling user current color -->
         <div id="rgb" class="color"><b>rgb(<span id="redAmountRGB">255</span>, <span id="greenAmountRGB">0</span>, <span id="blueAmountRGB">0</span>)</b></div>
-        <div id="hex" class="color"><b># <span id="redAmountHEX"></span><span id="greenAmountHEX"></span><span id="blueAmountHEX"></span></b></div>
+        <div id="hex" class="color"><b>#<span id="redAmountHEX"></span><span id="greenAmountHEX"></span><span id="blueAmountHEX"></span></b></div>
+        <div id="hsl" class="color"><b>hsl(<span id="hue"></span>°, <span id="saturation"></span>%, <span id="lightness"></span>%)</b></div>
 
         <!-- sliders for colors -->
         <input type="range" min="0" max="1530" value="0" id="colorRange">
@@ -25,6 +26,7 @@
     <script>
         // hide color reads outs not being used right now
         document.getElementById("hex").style.display = "none";
+        document.getElementById("hsl").style.display = "none";
         // the color of the example
         var red = 255;
         var green = 0;
