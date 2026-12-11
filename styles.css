@@ -1,8 +1,8 @@
 #displayColor {
     position: absolute;
-    left: calc(50% - 21.26%);/*300px);*/
+    left: calc(50% - 21.26%);
     top: 75px;
-    width: 41.81%;/*590px;*/
+    width: 41.81%;
     height: 290px;
     background-color: rgb(255, 0, 0);
     border-radius: 25px;
@@ -12,9 +12,9 @@
 }
 #pickerBackground {
     position: absolute;
-    left: calc(50% - 21.26%);/*300px);*/
+    left: calc(50% - 21.26%);
     top: 400px;
-    width: 41.81%;/*590px;*/
+    width: 41.81%;
     height: 225px;
     background-color: rgb(150, 150, 150);
     border-radius: 25px;
@@ -24,9 +24,9 @@
 }
 #background {
     position: absolute;
-    left: calc(50% - 25.16%); /*355px);*/
+    left: calc(50% - 25.16%);
     top: 25px;
-    width: 49.61%; /* 700px;*/
+    width: 49.61%;
     height: 650px;
     background-color: rgb(200, 200, 200);
     border-style: solid;
@@ -47,9 +47,9 @@
 #colorRange {
     -webkit-appearance: none;
     position: absolute;
-    left: calc(50% - 17.72%);/*250px);*/
+    left: calc(50% - 17.72%);
     top: 585px;
-    width: 35.44%;/*500px;*/
+    width: 35.44%;
     height: 20px;
     outline: none;
     border-radius: 10px;
@@ -68,15 +68,15 @@
 /* pick a color with same shade */
 #pickColor {
     position: absolute;
-    left: calc(50% - 17.7179305%);/*250px);*/
+    left: calc(50% - 17.7179305%);
     top: 430px;
-    width: 35.4358611%;/*500px;*/
+    width: 35.4358611%;
     height: 128px;
     display: flex;
     flex-wrap: wrap;
 }
 .square {
-    width: 0.8%;/*4px;*/
+    width: 0.8%;
     height: 4px;
 }
 
@@ -95,7 +95,7 @@
 /* buttons */
 #rightColorReadOut {
     position: absolute;
-    right: calc(50% + 50px + 7.09%);/*+ 150px);*/
+    right: calc(50% + 50px + 7.09%);
     top: 35px;
     font-size: 23px;
     border-width: 3px;
@@ -104,10 +104,25 @@
 }
 #leftColorReadOut {
     position: absolute;
-    left: calc(50% + 50px + 7.09%);/*+ 150px);*/
+    left: calc(50% + 50px + 7.09%);
     top: 35px;
     font-size: 23px;
     border-width: 3px;
     border-radius: 3px;
     background-color: rgb(150, 150, 150);
+}
+
+#exampleTextBlack {
+    position: absolute;
+    right: calc(50% + 20px);
+    top: 150px;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+}
+#exampleTextWhite {
+    position: absolute;
+    left: calc(50% + 20px);
+    top: 150px;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
 }
