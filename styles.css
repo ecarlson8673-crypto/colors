@@ -15,7 +15,7 @@
     left: calc(50% - 300px);
     top: 400px;
     width: 590px;
-    height: 300px;
+    height: 200px;
     background-color: rgb(150, 150, 150);
     border-radius: 25px;
     border-style: solid;
@@ -27,7 +27,7 @@
     left: calc(50% - 355px);
     top: 25px;
     width: 700px;
-    height: 725px;
+    height: 625px;
     background-color: rgb(200, 200, 200);
     border-style: solid;
     border-radius: 25px;
