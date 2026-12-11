@@ -89,9 +89,9 @@ function updateText() {
             if (maxColor == "R") {
                 hue = 60 * (((G - B) / difference) % 6);
             } else if (maxColor == "G") {
-                hue = 60 * ((B - R) / (difference + 2));
+                hue = 60 * (((B - R) / difference) + 2);
             } else if (maxColor == "B") {
-                hue = 60 * ((R - G) / (difference + 4));
+                hue = 60 * (((R - G) / difference) + 4);
             }
         }
         while (hue < 0) {
