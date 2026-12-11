@@ -107,6 +107,9 @@ function updateText() {
         // turn to percent
         lightness *= 100;
         saturation *= 100;
-        
+        // update read out
+        document.getElementById("hue").innerHTML = hue;
+        document.getElementById("saturation").innerHTML = saturation;
+        document.getElementById("lightness").innerHTML = lightness;
     }
 }
