@@ -36,9 +36,9 @@
 }
 .color {
     position: absolute;
-    left: calc(50% - 50px);
+    left: calc(50% - 100px);
     top: 35px;
-    width: 100px;
+    width: 200px;
     text-align: center;
     font-size: 25px;
 }
