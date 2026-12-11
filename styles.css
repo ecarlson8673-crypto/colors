@@ -77,7 +77,7 @@
 }
 .square {
     width: 0.8%;/*4px;*/
-    height: 0.03125%;/*4px;*/
+    height: 4px;
 }
 
 /* the current color that is being displayed from the color options */
