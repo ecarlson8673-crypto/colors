@@ -91,3 +91,15 @@
     border-style: solid;
     border-color: rgb(255, 255, 255);
 }
+
+/* buttons */
+#rightColorReadOut {
+    position: absolute;
+    left: calc(50% + 100px);
+    top: 35px;
+}
+#leftColorReadOut {
+    position: absolute;
+    right: calc(50% + 100px);
+    top: 35px;
+}
