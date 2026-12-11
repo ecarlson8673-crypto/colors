@@ -34,13 +34,25 @@ document.getElementById("colorRange").oninput = function() {
 }
 
 function updateExample() {
-    // update vaiables that store the value of the color
-    document.getElementById("redAmount").innerHTML = Math.round(red - offsetR);
-    document.getElementById("greenAmount").innerHTML = Math.round(green - offsetG);
-    document.getElementById("blueAmount").innerHTML = Math.round(blue - offsetB);
+    updateText();
     // update example
     let R = Math.round(red - offsetR);
     let G = Math.round(green - offsetG);
     let B = Math.round(blue - offsetB);
     document.getElementById("displayColor").style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
+}
+
+// check what type of color is currently being displayed and display correct one
+function updateText() {
+    if (type == "rgb") {
+        // update the value of the color rgb
+        document.getElementById("redAmountRGB").innerHTML = Math.round(red - offsetR);
+        document.getElementById("greenAmountRGB").innerHTML = Math.round(green - offsetG);
+        document.getElementById("blueAmountRGB").innerHTML = Math.round(blue - offsetB);
+    } else if (type == "hex") {
+        // display the value of the color hex
+        document.getElementById("redAmountHEX").innerHTML = parseInt(hexString, Math.round(red - offsetR));
+        document.getElementById("greenAmountHEX").innerHTML = parseInt(hexString, Math.round(green - offsetG));
+        document.getElementById("blueAmountHEX").innerHTML = parseInt(hexString, Math.round(green - offsetG));
+    }
 }

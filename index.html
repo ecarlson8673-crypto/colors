@@ -7,7 +7,9 @@
         <div id="pickerBackground"></div>
         <div id="displayColor"></div>
         
-        <div id="color"><b>rgb(<span id="redAmount">255</span>, <span id="greenAmount">0</span>, <span id="blueAmount">0</span>)</b></div>
+        <!-- the texts telling user current color -->
+        <div id="rgb" class="color"><b>rgb(<span id="redAmountRGB">255</span>, <span id="greenAmountRGB">0</span>, <span id="blueAmountRGB">0</span>)</b></div>
+        <div id="hex" class="color"><b># <span id="redAmountHEX"></span><span id="greenAmountHEX"></span><span id="blueAmountHEX"></span></b></div>
 
         <!-- sliders for colors -->
         <input type="range" min="0" max="1530" value="0" id="colorRange">
@@ -21,6 +23,8 @@
         <div id="ex"></div>
     </body>
     <script>
+        // hide color reads outs not being used right now
+        document.getElementById("hex").style.display = "none";
         // the color of the example
         var red = 255;
         var green = 0;
@@ -36,6 +40,8 @@
         var mouseIsDown = false;
         // check if the mouse was over the color options when it went down
         var moveCurrentColor = false;
+        // current color type (rgb, hex, ect)
+        var type = "rgb";
 
         // start the circle for picking the color from the options in the lower left corner
         {
@@ -45,10 +51,9 @@
             document.getElementById("currentColor").style.left = `${leftBound - 5}px`;
             document.getElementById("currentColor").style.top = `${topBound - 5 + height}px`;
         }
-        document.getElementById("ex").innerHTML = window.innerWidth + ", " + window.innerHeight;
     </script>
     <script src="javascript/colorSlider.js"></script>
     <script src="javascript/colorOptions.js"></script>
     <script src="javascript/moveMouse.js"></script>
-    <script src="javascript/switchSettings.js"></script>
+    <script src="javascript/changeButtons.js"></script>
 </html>
