@@ -15,15 +15,6 @@
         <div id="pickColor"></div>        
         <div id="currentColor"></div>
 
-        <!-- sliders for rgb -->
-        <div id="titleR">Red</div>
-        <input type="range" min="0" max="255" value="255" class="slider" id="sliderR">
-        <div id="titleG">Green</div>
-        <input type="range" min="0" max="255" value="0" class="slider" id="sliderG">
-        <div id="titleB">Blue</div>
-        <input type="range" min="0" max="255" value="0" class="slider" id="sliderB">
-
-        <button id="switchColorPicker" onclick="switchColorPicker()">Switch</button>
         <div id="ex"></div>
     </body>
     <script>
@@ -42,8 +33,6 @@
         var mouseIsDown = false;
         // check if the mouse was over the color options when it went down
         var moveCurrentColor = false;
-        // current color picker on
-        var currentColorPicker = "fade";
 
         // start the circle for picking the color from the options in the lower left corner
         {

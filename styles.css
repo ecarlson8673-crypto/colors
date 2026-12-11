@@ -64,61 +64,6 @@
     background: rgb(0, 0, 0);
     cursor: pointer;
 }
-#sliderR {
-    -webkit-appearance: none;
-    position: absolute;
-    left: calc(50% - 250px);
-    top: 650px;
-    width: 100px;
-    height: 14px;
-    border-radius: 7px;
-    background: rgb(255, 0, 0);
-}
-#sliderG {
-    -webkit-appearance: none;
-    position: absolute;
-    left: calc(50% - 50px);
-    top: 650px;
-    width: 100px;
-    height: 14px;
-    border-radius: 7px;
-    background: rgb(0, 255, 0);
-}
-#sliderB {
-    -webkit-appearance: none;
-    position: absolute;
-    left: calc(50% + 150px);
-    top: 650px;
-    width: 100px;
-    height: 14px;
-    border-radius: 7px;
-    background: rgb(0, 0, 255);
-}
-.slider::-webkit-slider-thumb {
-    -webkit-appearance: none;
-    appearance: none;
-    width: 14px;
-    height: 14px;
-    border-radius: 7px;
-    background: rgb(0, 0, 0);
-    cursor: pointer;
-}
-
-#titleR {
-    position: absolute;
-    left: calc(50% - 220px);
-    top: 630px;
-}
-#titleG {
-    position: absolute;
-    left: calc(50% - 20px);
-    top: 630px;
-}
-#titleB {
-    position: absolute;
-    left: calc(50% + 180px);
-    top: 630px;
-}
 
 /* pick a color with same shade */
 #pickColor {
