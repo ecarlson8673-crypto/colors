@@ -38,7 +38,6 @@ function changePicker() {
         let G = ((row / height) * (1 - (column / width)) * (green / 255) * 255) + ((column / width) * 255 * (row / height));
         let B = ((row / height) * (1 - (column / width)) * (blue / 255) * 255) + ((column / width) * 255 * (row / height));
         document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
-        document.body.style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         // increase column
         column++;
     }
