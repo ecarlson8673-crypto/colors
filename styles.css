@@ -95,15 +95,17 @@
 /* buttons */
 #rightColorReadOut {
     position: absolute;
-    right: calc(50% + 90px);
+    right: calc(50% + 150px);
     top: 35px;
-    font-size: 25px;
+    font-size: 23px;
     border-width: 3px;
+    border-radius: 3px;
 }
 #leftColorReadOut {
     position: absolute;
-    left: calc(50% + 90px);
+    left: calc(50% + 150px);
     top: 35px;
-    font-size: 25px;
+    font-size: 23px;
     border-width: 3px;
+    border-radius: 3px;
 }
