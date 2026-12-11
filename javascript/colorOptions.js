@@ -34,9 +34,9 @@ function changePicker() {
             column = 0;
             row++;
         }
-        let R = Math.abs((row / height) * (1 - (column / width)) * (red / 255) * 255) + ((column / width) * 255 * (row / height));
-        let G = Math.abs((row / height) * (1 - (column / width)) * (green / 255) * 255) + ((column / width) * 255 * (row / height));
-        let B = Math.abs((row / height) * (1 - (column / width)) * (blue / 255) * 255) + ((column / width) * 255 * (row / height));
+        let R = ((row / height) * (1 - (column / width)) * (red / 255) * 255) + ((column / width) * 255 * (row / height));
+        let G = ((row / height) * (1 - (column / width)) * (green / 255) * 255) + ((column / width) * 255 * (row / height));
+        let B = ((row / height) * (1 - (column / width)) * (blue / 255) * 255) + ((column / width) * 255 * (row / height));
         document.getElementById(`${i}`).style.backgroundColor = `rgb(${R}, ${G}, ${B})`;
         // increase column
         column++;

@@ -108,8 +108,8 @@ function updateText() {
         lightness *= 100;
         saturation *= 100;
         // update read out
-        document.getElementById("hue").innerHTML = hue;
-        document.getElementById("saturation").innerHTML = saturation;
-        document.getElementById("lightness").innerHTML = lightness;
+        document.getElementById("hue").innerHTML = Math.round(hue);
+        document.getElementById("saturation").innerHTML = Math.round(saturation);
+        document.getElementById("lightness").innerHTML = Math.round(lightness);
     }
 }
