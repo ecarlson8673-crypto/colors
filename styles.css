@@ -34,7 +34,7 @@
     border-color: rgb(0, 0, 0);
     border-width: 5px;
 }
-#color {
+.color {
     position: absolute;
     left: calc(50% - 350px);
     top: 35px;

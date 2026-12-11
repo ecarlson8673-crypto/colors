@@ -44,12 +44,12 @@ function updateExample() {
 
 // check what type of color is currently being displayed and display correct one
 function updateText() {
-    if (type == "rgb") {
+    if (readOutType == "rgb") {
         // update the value of the color rgb
         document.getElementById("redAmountRGB").innerHTML = Math.round(red - offsetR);
         document.getElementById("greenAmountRGB").innerHTML = Math.round(green - offsetG);
         document.getElementById("blueAmountRGB").innerHTML = Math.round(blue - offsetB);
-    } else if (type == "hex") {
+    } else if (readOutType == "hex") {
         // display the value of the color hex
         /*document.getElementById("redAmountHEX").innerHTML = parseInt(hexString, Math.round(red - offsetR));
         document.getElementById("greenAmountHEX").innerHTML = parseInt(hexString, Math.round(green - offsetG));

@@ -1,22 +1,22 @@
 // change the type of color returned (rgb, hex, ect)
 function rightColorReadOut() {
     hideAllReadOut();
-    if (type == "rgb") {
-        type = "hex";
+    if (readOutType == "rgb") {
+        readOutType = "hex";
         document.getElementById("hex").style.display = "";
-    } else if (type == "hex") {
-        type = "rgb";
+    } else if (readOutType == "hex") {
+        readOutType = "rgb";
         document.getElementById("rgb").style.display = "";
     }
 }
 
 function leftColorReadOut() {
     hideAllReadOut();
-    if (type == "rgb") {
-        type = "hex";
+    if (readOutType == "rgb") {
+        readOutType = "hex";
         document.getElementById("hex").style.display = "";
-    } else if (type == "hex") {
-        type = "rgb";
+    } else if (readOutType == "hex") {
+        readOutType = "rgb";
         document.getElementById("rgb").style.display = "";
     }
 }
